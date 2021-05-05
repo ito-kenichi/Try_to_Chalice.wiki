@@ -47,3 +47,10 @@ chaliceの後始末
 ```
 chalice delete
 ```
+
+Reactの環境構築（cloud9のコマンドで以下を実行）
+```
+npx create-react-app my-app
+cd my-app
+npm start
+```
