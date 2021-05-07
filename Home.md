@@ -14,7 +14,7 @@ vi ~/.aws/config
 
 ----------
 [default]
-region = ap-northeast-1
+region = us-west-2
 ----------
 ```
 
