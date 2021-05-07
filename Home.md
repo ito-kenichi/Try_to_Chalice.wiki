@@ -2,11 +2,11 @@ Chalice & React & Cloud9参考情報
 
 https://qiita.com/hiro-tech1192/items/6cff6aa94c52770c89f5
 
-Cloud9で設定はdefaultで環境構築
-IAMロールをXXXXで作成
-作成したロールをEC2へ設定
-AMTCを無効化
-リージョンを設定
+* Cloud9の設定は全てdefaultで環境構築
+* IAMロールをXXXXで作成
+* 作成したロールをEC2へ設定
+* AMTCを無効化
+* リージョンを設定
 ```
 vi ~/.aws/config
 
